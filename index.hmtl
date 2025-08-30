@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>University Interactive Dashboard</title>
+    <meta charset="utf-8" />
+  </head>
+  <body>
+    <div class="stApp">
+      <!-- Sidebar -->
+      <div class="sidebar"> ... </div>
+
+      <!-- Main content -->
+      <h1>University Interactive Dashboard</h1>
+      <p>Welcome! Use the sidebar to navigate modules.</p>
+    </div>
+  </body>
+</html>
